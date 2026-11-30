@@ -42,6 +42,6 @@ Backend-focused software developer and engineering student, building secure full
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=RISTONRODZ&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=RISTONRODZ&layout=compact&theme=default&hide_border=true" alt="Top Langs" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=RISTONRODZ&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RISTONRODZ&layout=compact&theme=default&hide_border=true" alt="Top Langs" height="165" />
 </p>
